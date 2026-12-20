@@ -158,73 +158,6 @@
   }
 }
 
-/* ============ 数字艺术：图廊 ============ */
-.gallery-page #recent-posts .recent-post-items {
-  display: grid !important;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-}
-.gallery-page #recent-posts .recent-post-item {
-  position: relative !important;
-  display: block !important;
-  height: auto !important;
-  aspect-ratio: 4 / 3;
-  margin: 0 !important;
-  border-radius: 14px;
-  overflow: hidden;
-  background: rgba(255, 255, 255, .03);
-}
-.gallery-page #recent-posts .post_cover {
-  position: absolute !important;
-  inset: 0;
-  width: 100% !important;
-  height: 100% !important;
-}
-.gallery-page #recent-posts .post-bg {
-  width: 100% !important;
-  height: 100% !important;
-  object-fit: cover !important;
-  transition: transform .45s ease;
-}
-.gallery-page #recent-posts .recent-post-item:hover .post-bg {
-  transform: scale(1.07);
-}
-/* 底部渐变 + 标题 */
-.gallery-page #recent-posts .post_cover::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 60%;
-  background: linear-gradient(to top, rgba(0, 0, 0, .82), rgba(0, 0, 0, 0));
-  pointer-events: none;
-}
-.gallery-page #recent-posts .recent-post-info {
-  position: absolute !important;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 3;
-  padding: 16px !important;
-  width: 100% !important;
-}
-.gallery-page #recent-posts .article-title {
-  color: #fff !important;
-  font-size: 1rem !important;
-  text-shadow: 0 1px 6px rgba(0, 0, 0, .6);
-}
-.gallery-page #recent-posts .article-meta-wrap {
-  margin-top: 6px !important;
-  justify-content: flex-start !important;
-}
-
-@media (max-width: 900px) {
-  .gallery-page #recent-posts .recent-post-items {
-    grid-template-columns: 1fr;
-  }
-}
-
 /* ============ 首页中栏：去掉翻页 ============ */
 .home-page #recent-posts #pagination {
   display: none !important;
@@ -237,9 +170,6 @@
     box-shadow: none !important;
   }
   #recent-posts .recent-post-item:hover .post-bg {
-    transform: none !important;
-  }
-  .gallery-page #recent-posts .recent-post-item:hover .post-bg {
     transform: none !important;
   }
 }

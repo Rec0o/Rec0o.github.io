@@ -21,7 +21,7 @@
       ['技术博客', '/categories/技术博客/'],
       ['社会工程', '/categories/社会工程/'],
       ['随笔杂谈', '/categories/随笔杂谈/'],
-      ['数字艺术', '/categories/数字艺术/']
+      ['友链', '/link/']
     ];
 
     nav.innerHTML = items.map(function (i) {
