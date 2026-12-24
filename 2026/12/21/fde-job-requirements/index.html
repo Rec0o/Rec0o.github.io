@@ -1,0 +1,723 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="dark"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>FDE 值不值得去？——政策、JD 和一本账 | Rec0 Space</title><meta name="author" content="Rec0"><meta name="copyright" content="Rec0"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#0d1117"><meta name="description" content="先说结论：政策是真的，岗位是真的，钱也是真的；但「国家喊你去做 FDE，所以赶紧报班」这个推理是假的。 这是一份研究笔记，不是任务清单，也不是劝进或劝退。证据等级是我自己标的：A 是官方原文或一手 JD，B 是有编辑的媒体或行业报告，C 是聚合站、个人经历与推断。A 只说明能核验，不说明结论一定对；B、C 也能用，但要打折。挑用得上的看。  2026 年，FDE 从 AI 圈的黑话变成了政策词汇">
+<meta property="og:type" content="article">
+<meta property="og:title" content="FDE 值不值得去？——政策、JD 和一本账">
+<meta property="og:url" content="https://rec0o.github.io/2026/12/21/fde-job-requirements/index.html">
+<meta property="og:site_name" content="Rec0 Space">
+<meta property="og:description" content="先说结论：政策是真的，岗位是真的，钱也是真的；但「国家喊你去做 FDE，所以赶紧报班」这个推理是假的。 这是一份研究笔记，不是任务清单，也不是劝进或劝退。证据等级是我自己标的：A 是官方原文或一手 JD，B 是有编辑的媒体或行业报告，C 是聚合站、个人经历与推断。A 只说明能核验，不说明结论一定对；B、C 也能用，但要打折。挑用得上的看。  2026 年，FDE 从 AI 圈的黑话变成了政策词汇">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://rec0o.github.io/images/covers/ai-cover-fde.jpg">
+<meta property="article:published_time" content="2026-12-21T13:30:00.000Z">
+<meta property="article:modified_time" content="2026-12-24T13:50:00.000Z">
+<meta property="article:author" content="Rec0">
+<meta property="article:tag" content="AI">
+<meta property="article:tag" content="FDE">
+<meta property="article:tag" content="政策">
+<meta property="article:tag" content="职业">
+<meta property="article:tag" content="调研">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://rec0o.github.io/images/covers/ai-cover-fde.jpg"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "FDE 值不值得去？——政策、JD 和一本账",
+  "url": "https://rec0o.github.io/2026/12/21/fde-job-requirements/",
+  "image": "https://rec0o.github.io/images/covers/ai-cover-fde.jpg",
+  "datePublished": "2026-12-21T13:30:00.000Z",
+  "dateModified": "2026-12-24T13:50:00.000Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Rec0",
+      "url": "https://rec0o.github.io"
+    }
+  ]
+}</script><link rel="shortcut icon" href="https://github.com/Rec0o.png"><link rel="canonical" href="https://rec0o.github.io/2026/12/21/fde-job-requirements/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.0"><link rel="stylesheet" href="/vendor/fontawesome/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        const data = { value }
+
+        if (ttl != null) {
+          data.expiry = Date.now() + ttl * 86400000
+        }
+
+        localStorage.setItem(key, JSON.stringify(data))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!true && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d1117')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'FDE 值不值得去？——政策、JD 和一本账',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><link rel="stylesheet" href="/css/custom.css?v=20261220a"><link rel="stylesheet" href="/css/loader.css?v=20261102a"><link rel="stylesheet" href="/vendor/APlayer.min.css?v=20261102a"><link rel="stylesheet" href="/css/player.css?v=20261102a"><link rel="preload" href="/vendor/fontawesome/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/vendor/fontawesome/webfonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin><script>(function(){try{if(localStorage.getItem('rec0_loader_seen'))return;}catch(e){}document.documentElement.classList.add('rec0-loading');})();</script><meta name="generator" content="Hexo 8.1.2"></head><body><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url(/images/covers/ai-cover-fde.jpg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">Rec0 Space</span></a><a class="nav-page-title" href="/"><span class="site-name">FDE 值不值得去？——政策、JD 和一本账</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"></div></nav><div id="post-info"><h1 class="post-title">FDE 值不值得去？——政策、JD 和一本账</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-21T13:30:00.000Z" title="发表于 2026-12-21 21:30:00">2026-12-21</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-24T13:50:00.000Z" title="更新于 2026-12-24 21:50:00">2026-12-24</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/%E9%9A%8F%E7%AC%94%E6%9D%82%E8%B0%88/">随笔杂谈</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><blockquote>
+<p>先说结论：政策是真的，岗位是真的，钱也是真的；但「国家喊你去做 FDE，所以赶紧报班」这个推理是假的。</p>
+<p>这是一份研究笔记，不是任务清单，也不是劝进或劝退。证据等级是我自己标的：A 是官方原文或一手 JD，B 是有编辑的媒体或行业报告，C 是聚合站、个人经历与推断。A 只说明能核验，不说明结论一定对；B、C 也能用，但要打折。挑用得上的看。</p>
+</blockquote>
+<p>2026 年，FDE 从 AI 圈的黑话变成了政策词汇。</p>
+<p>它火得有理由。猎聘的一份报告显示，2026 年 6 月 FDE 岗位环比增长 237.21%，8 月单月新增接近上半年总量；人才供需比 0.28，大约 3.5 个岗位对着 1 个候选人。招聘网站上的 FDE 平均年薪报到 40.8 万元，中位数 36.6 万元。海外，Anthropic 给 FDE 标出 28 万到 32 万美元的年薪区间。</p>
+<p>于是两种叙事同时出现：一边说它是「AI 时代的黄金岗位」「年包百万」；另一边说它是「升级版外包」「纯乙方牛马」，等风过去头衔就凉了。</p>
+<p>都太急了。第一版文章里，我把公开 JD 拆成「现场、代码、结果」三个条件，回答的是<strong>FDE 在招什么人</strong>。这一版想再往下问三层：</p>
+<ul>
+<li>国家为什么在这个时点需要 FDE？它被写进了哪一层政策？</li>
+<li>政策与岗位描述共同指向的，究竟是哪几种能力？</li>
+<li>对一个具体的人——尤其是应届生——这笔账该怎么算？</li>
+</ul>
+<blockquote>
+<p>2026-12-24 晚补记：新增 1.5 上海把 FDE 做成培训项目的实践、2.4 两起经独立媒体报道的落地案例，以及证据口径提醒。数字均标注来源，企业口径仍不等于审计结论。</p>
+</blockquote>
+<h2 id="一、先把政策摊开：八份文件，FDE-被写在哪一层"><a href="#一、先把政策摊开：八份文件，FDE-被写在哪一层" class="headerlink" title="一、先把政策摊开：八份文件，FDE 被写在哪一层"></a>一、先把政策摊开：八份文件，FDE 被写在哪一层</h2><p>看政策最忌讳只看标题。正确的姿势是把文件按时间排开，看它离「人、钱、岗位」还有多远。</p>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>文件</th>
+<th>关键内容</th>
+<th>与 FDE 的距离</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>2025-08</td>
+<td>国发〔2025〕11 号《关于深入实施「人工智能+」行动的意见》</td>
+<td>2027、2030、2035 三阶段目标；六大重点领域；培育 AI 应用服务商；模型即服务、智能体即服务</td>
+<td>铺总需求，未提 FDE</td>
+</tr>
+<tr>
+<td>2025-12 成文 &#x2F; 2026-01 发布</td>
+<td>工信部联科〔2025〕279 号《「人工智能+制造」专项行动实施意见》</td>
+<td>大模型嵌入研发设计、中试验证、生产制造、营销服务、运营管理全流程；到 2027 年打造 1000 个高水平工业智能体、100 个工业高质量数据集、500 个典型场景；培养既懂 AI 又懂制造的复合型人才</td>
+<td>最硬的需求侧场景，未点名 FDE</td>
+</tr>
+<tr>
+<td>2026-03</td>
+<td>《国民经济和社会发展第十五个五年规划纲要》</td>
+<td>全面实施「人工智能+」行动；全方位推进数智技术赋能；健全中小企业数智赋能服务体系；提高工程硕博士培养比重；完善适应 AI 的就业创业措施</td>
+<td>中长期方向，未提 FDE</td>
+</tr>
+<tr>
+<td>2026-04</td>
+<td>教科信〔2026〕1 号《「人工智能+教育」行动计划》</td>
+<td>到 2030 年 AI 与教育深度融合；AI 通识课、微专业、教师智能素养、交叉融合专业群</td>
+<td>供给侧培养，未提 FDE</td>
+</tr>
+<tr>
+<td>2026-08</td>
+<td>工信厅科函〔2026〕414 号《关于开展人工智能应用服务商培育专项行动的通知》</td>
+<td>到 2026 年底、2027 年底服务商资源池分别超 2000 家、3000 家；建池、强供给、扩应用、优支撑</td>
+<td><strong>一处点名 FDE</strong>：鼓励服务商搭建 FDE 团队，扎根用户现场</td>
+</tr>
+<tr>
+<td>2026-09</td>
+<td>工信部信发〔2026〕209 号《「人工智能+软件」专项行动实施方案》</td>
+<td>智能编程、智能体软件、智能软件服务；专门提出促进软件产业就业友好发展，稳岗、扩岗、转岗</td>
+<td>改变交付方式与岗位结构，未提 FDE</td>
+</tr>
+<tr>
+<td>2026-10</td>
+<td>国办发〔2026〕29 号《关于适应人工智能技术发展助力构建就业友好型发展方式的意见》</td>
+<td>就业优先；AI 新职业开发；微专业与专项培训；就业风险评估；规范 AI 在人力资源管理中的应用</td>
+<td>宏观就业政策，<strong>未提 FDE</strong></td>
+</tr>
+<tr>
+<td>2026-11 成文 &#x2F; 12-02 发布</td>
+<td>工信厅企业函〔2026〕531 号《关于开展「智赋万企」人工智能赋能中小企业全国行活动的通知》</td>
+<td>到 2028 年千场以上对接活动、服务不少于 2 万家中小企业；需求诊断、供需匹配、场景培育、人才培养、数据供给</td>
+<td><strong>两处点名 FDE</strong>：驻企服务模式 + 人才培养</td>
+</tr>
+</tbody></table>
+<h3 id="1-1-先铺路：应用要落地，服务要有人"><a href="#1-1-先铺路：应用要落地，服务要有人" class="headerlink" title="1.1 先铺路：应用要落地，服务要有人"></a>1.1 先铺路：应用要落地，服务要有人</h3><p>2025 年 8 月的国发 11 号文没有提 FDE，但它把「人工智能+」定为覆盖产业、消费、民生、治理的系统行动，还给出了很具体的普及率目标：到 2027 年，新一代智能终端、智能体等在重点领域的应用普及率超 70%；到 2030 年超 90%。文件专门写「培育人工智能应用服务商」「打造人工智能应用服务链」「模型即服务」「智能体即服务」。</p>
+<p>翻译成人话：国家要的不只是几个大模型，还要有人把模型送进工厂、医院、学校和政务大厅。</p>
+<p>「十五五」规划纲要接着把这件事拆到章节：制造业推进「智改数转网联」，健全中小企业数智赋能服务体系，提高工程硕博士培养比重，同时要求「综合应对外部环境变化和人工智能等新技术发展对就业的影响」。它关心两头：应用要跑起来，就业要稳得住。</p>
+<p>真正把场景写细的是《「人工智能+制造」专项行动实施意见》。它要求把大模型嵌入<strong>研发设计、中试验证、生产制造、营销服务、运营管理</strong>全流程：研发端做辅助设计、仿真、代码辅助编写；生产端做排产调度、机器视觉质检、无人巡检、设备预测性维护；服务端做智能客服、个性化推荐；运营端做库存预警、供应链协同。目标包括到 2027 年打造 1000 个高水平工业智能体、100 个工业高质量数据集、500 个典型场景。</p>
+<p>对比一下 FDE 的 JD 就会发现：这些句子里几乎每一句都能对应到 FDE 的工作内容——只是文件里没有用 FDE 这个词。</p>
+<p>供给侧的文件也在同时铺路。《「人工智能+教育」行动计划》把 AI 列为高校公共基础课，推动交叉融合专业群、微专业、微证书、教师智能素养标准和实训基地；《「人工智能+软件」专项行动实施方案》则推动智能编程从代码补全走向覆盖需求分析、代码生成、测试验证的全流程，培育智能体软件和智能软件服务。后者还专门写了一条「促进软件产业就业友好发展」，官方发布会的说法是「稳岗、扩岗、转岗」——既承认智能编程对部分岗位的替代压力，也指望新业态创造新岗位。</p>
+<p>对个人的含义很直接：<strong>会重复写代码的溢价在下降，知道如何把 AI 组织成可交付系统的人溢价在上升；但这份溢价会不会变成初级岗位，是另一件事。</strong></p>
+<h3 id="1-2-再点名：两份工信部通知，三个「鼓励」"><a href="#1-2-再点名：两份工信部通知，三个「鼓励」" class="headerlink" title="1.2 再点名：两份工信部通知，三个「鼓励」"></a>1.2 再点名：两份工信部通知，三个「鼓励」</h3><p>2026 年 8 月 31 日，工信部办公厅发布《关于开展人工智能应用服务商培育专项行动的通知》（工信厅科函〔2026〕414 号）。文件打算建一个服务商资源池：2026 年底超过 2000 家，2027 年底超过 3000 家；支持应用服务团、中试基地、算力券、智能编程工具、场景开放和实训基地。在这场面向企业的大部署里，FDE 只出现了一次：</p>
+<blockquote>
+<p>「鼓励服务商搭建前线部署工程师（FDE）团队，扎根用户现场，保障场景落地。」</p>
+</blockquote>
+<p>三个月后，12 月 2 日公开的《关于开展「智赋万企」人工智能赋能中小企业全国行活动的通知》（工信厅企业函〔2026〕531 号）再次点名，而且给了 FDE 一段几乎可以直接当职责说明的话：</p>
+<blockquote>
+<p>「鼓励人工智能应用服务商探索前线部署工程师等驻企服务模式，推动技术人员深入企业业务一线，与企业共同开展场景挖掘、方案设计、快速开发、部署验证和迭代优化，实现从需求诊断到应用落地的全流程服务。」</p>
+</blockquote>
+<p>文件第二处写的是人才培养：</p>
+<blockquote>
+<p>「探索加强前线部署工程师等人工智能复合型人才培养，提升场景挖掘、方案设计、开发部署和迭代优化能力。」</p>
+</blockquote>
+<p>两份文件合起来，政策的分工就清楚了：414 号解决「谁来提供服务」，531 号解决「服务如何送到中小企业」。FDE 被放在「驻企服务」和「人才培养」两个词旁边。</p>
+<p>但要注意力度：原文用的是「鼓励」「探索」，不是「必须」「应当」。文件给出的量化指标是服务商数量和活动场次，不是 FDE 的岗位数或薪资。<strong>2000 家服务商、2 万家被服务企业，不等于 2 万个 FDE offer；中间还隔着订单、预算和团队编制。</strong></p>
+<h3 id="1-3-没被写进去的部分，同样重要"><a href="#1-3-没被写进去的部分，同样重要" class="headerlink" title="1.3 没被写进去的部分，同样重要"></a>1.3 没被写进去的部分，同样重要</h3><p>第一，<strong>FDE 还不是国家职业分类里的一个独立职业</strong>。2026 年 9 月公布的新一批 11 个新职业、23 个新工种里，有数字孪生工程技术人员、具身智能机器人应用技术员、智能体开发员等，没有 FDE。2026 年 12 月中国信通院发布的《人工智能前线部署工程师发展研究报告》也明确写道：FDE 尚未作为独立职业纳入《职业分类大典（2022）》。媒体把它叫「新职业」可以理解，但那是口语，不是职业分类事实。</p>
+<p>第二，<strong>没有全国统一的 FDE 职业标准或准入资格</strong>。2026 年 12 月 19 日，浙江省人工智能学院发布了一份 L1–L3 的《前线部署工程师三级人才能力标准（试行）》，设需求诊断与价值定义、方案设计与技术适配、数据治理与模型评测、系统集成与运行保障、应用运营与成效验证、组织协同与经验复用六个能力域，从效果、效率、使用、合规四个维度评价。它由学院与西湖区委组织部（人才办）、杭州电子科技大学、Datawhale、浙江大学本科生院、上海交大安泰经管学院等 12 家单位共建，下一步才推进认证试点。同一时期，CCSA TC601 在 11 月 3 日开了《前线部署工程师（FDE）能力分级要求》第二次研讨会，中国软件行业协会 9 月征集《前线部署工程师（FDE）能力评价标准》团体标准参编单位。这些都还是「试行」「在制」「研究」。市面上若已有厂商推出 FDE 认证，那是厂商认证，不是国家职业资格。</p>
+<p>第三，<strong>不是所有叫 FDE 的岗位都是 AI 岗</strong>。在消费电子、半导体等行业，FDE 传统上也可以指 Field Design Engineer；招聘里还有一些「FDE」实际是驻场实施或人力外包。政策语境里的 FDE 特指人工智能前线部署工程师。</p>
+<p>第四，<strong>国家更在意的是就业稳定，而不是批量制造高薪岗位</strong>。2026 年 10 月 23 日公布的国办发〔2026〕29 号文专门谈 AI 与就业，通篇没有提 FDE；它点名的代表性职业是数字化管理师、人工智能工程技术人员、人工智能训练师等。文件同时要求建立 AI 应用就业风险评估机制，规范 AI 在人力资源管理中的应用，治理算法造成的就业歧视、虚假招聘和隐私侵犯。把这份文件放在一起读，就会明白政策的底色：<strong>发展 AI 要稳就业，要让劳动者能转型、能兜底；FDE 是这条大逻辑里的一个可能解法，不是全部答案。</strong></p>
+<h3 id="1-4-一条会漏水的传导链"><a href="#1-4-一条会漏水的传导链" class="headerlink" title="1.4 一条会漏水的传导链"></a>1.4 一条会漏水的传导链</h3><p>从文件到 offer，中间至少隔着五道关：</p>
+<p>部委文件 → 地方配套与资源池 → 服务商拿到项目 → 团队扩编、招人 → 你收到 offer。</p>
+<p>第一道只说明方向；第二、三道决定钱；第四、五道才轮到你。任何一环漏水，热度就传不到个人。所以看一个地区或一家公司值不值得去，可以用这条链反查：</p>
+<ul>
+<li>当地有没有把应用服务商、人工智能应用场景写进年度行动计划或预算？</li>
+<li>这家公司是否真的进了资源池、拿到项目、有续约和复购？</li>
+<li>团队里资深 FDE 有多少？去年走了几个？新人在做项目还是做售前？</li>
+</ul>
+<p>政策只能回答「风往哪吹」，不能回答「你这艘船有没有桨」。</p>
+<h3 id="1-5-地方已经在办班：发的是结业证，不是执业资格"><a href="#1-5-地方已经在办班：发的是结业证，不是执业资格" class="headerlink" title="1.5 地方已经在办班：发的是结业证，不是执业资格"></a>1.5 地方已经在办班：发的是结业证，不是执业资格</h3><p>如果只看部委文件，很容易觉得政策还停在纸面。上海给出的信号更具体：</p>
+<ul>
+<li>2026 年 2 月 12 日下午，徐汇区首期 FDE 专题培训在上海创智学院开班。由徐汇区新型工业化办、投促办联合上海创智学院、库帕思等举办，政企融合编班，近 200 人参加开班仪式，课程持续至 3 月，采用大班授课、小班研讨、项目实训；区里提出到 2027 年底建成一支 FDE 工程师储备库（<a target="_blank" rel="noopener" href="https://www.shanghai.gov.cn/nw15343/20260213/57783c983a3b4e0194dd6e350a38bdb1.html">上海市政府&#x2F;徐汇区 2026-02-13</a>）。</li>
+<li>2026 年 4 月，上海市规划和自然资源局组织面向社会的公益性质「2026 年上海量子城市空间智能建设公开课暨 FDE 培训」，围绕前沿趋势、量子城市建设、场景应用，4 月起连办三期（<a target="_blank" rel="noopener" href="https://ghzyj.sh.gov.cn/zfkf/20260417/c0086b45fa9843c59cf9286cbd8e9dd4.html">上海市规划和自然资源局 2026-04-01</a>）。</li>
+<li>2026 年 9 月 22 日，上海市产业技术创新促进会、上海市人工智能行业协会联合主办「上海市企业技术中心 FDE 通识班（第一期）」，市经信委副主任潘焱出席，逾 30 家国家级、市级企业技术中心负责人参加。课程有华东师大的《生成式人工智能应用与 FDE 导论：从 AI 能力走向真实业务问题》、上海电信的《AI 时代生产方式变革与一线作战能力升级》和中电金信的企业大模型落地实践；上海电信还分享了「智惠工程师」FDE 队伍建设（<a target="_blank" rel="noopener" href="https://www.shanghai.gov.cn/nw31406/20260924/0bd728c7acf646108f7816b1579d10b8.html">上海市政府&#x2F;市经济信息化委 2026-09-24</a>）。</li>
+</ul>
+<p><strong>说人话：</strong> 买单的人已经不只是 AI 公司——地方政府、行业主管部门、国企和行业协会都在下场；课程关键词也已经从「提示词」转向「业务诊断」「驻场验证」「队伍建设」。这说明 FDE 被当成应用落地的人才问题，而不只是技术培训。</p>
+<p>但三件事不能混为一谈：<strong>有政府背景的培训 ≠ 职业资格 ≠ 就业 offer。</strong> 截至本稿完成时，没有查到这些班对应国家职业资格；效果也要看师资、项目实训、往期学员去向和用人方评价。想报名，把「政策背景」从决策依据里拿掉，再算学费与机会成本。</p>
+<h2 id="二、把政策翻译成岗位：七件事、π-型能力与四种「FDE」"><a href="#二、把政策翻译成岗位：七件事、π-型能力与四种「FDE」" class="headerlink" title="二、把政策翻译成岗位：七件事、π 型能力与四种「FDE」"></a>二、把政策翻译成岗位：七件事、π 型能力与四种「FDE」</h2><h3 id="2-1-七个能力域：从发现问题到复盘沉淀"><a href="#2-1-七个能力域：从发现问题到复盘沉淀" class="headerlink" title="2.1 七个能力域：从发现问题到复盘沉淀"></a>2.1 七个能力域：从发现问题到复盘沉淀</h3><p>信通院 2026 年 12 月的报告，是目前公开资料里对 FDE 工作拆得最细的一份。它把 FDE 定义为：深入客户真实业务和技术环境，以业务问题为起点，综合业务分析与工程技术，承担七类工程化交付，把 AI 能力嵌入生产经营流程并形成可验证的业务价值。</p>
+<p>下面表格的「说人话」是我的翻译，不是原文：</p>
+<table>
+<thead>
+<tr>
+<th>能力域</th>
+<th>说人话</th>
+<th>面试&#x2F;工作中怎么验</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>需求诊断</td>
+<td>从经营目标与流程里挖出值得做的问题，先算清「现在多贵、以后多好」，再定范围与验收</td>
+<td>给一个真实流程，写 1 页问题定义：基线、目标、范围、不做什么</td>
+</tr>
+<tr>
+<td>方案设计</td>
+<td>把问题拆成任务，划清人、模型、系统的职责，设计异常分支、人工复核、降级、回滚、追溯</td>
+<td>画清异常路径与人机边界；能说出为什么这里用规则、RAG、Agent 或干脆不自动化</td>
+</tr>
+<tr>
+<td>数据治理</td>
+<td>把脏数据、散知识、权限和更新问题解决掉</td>
+<td>交得出数据字典、语料&#x2F;清洗结果、评测集，权限可追溯</td>
+</tr>
+<tr>
+<td>模型适配</td>
+<td>选模型、调提示、做 RAG&#x2F;微调、工具编排，并在测试环境证明它行</td>
+<td>有选型理由、有对比评测、有失败样例，不是只看 demo</td>
+</tr>
+<tr>
+<td>系统集成</td>
+<td>接进 ERP、CRM、MES、工单、协同办公与设备系统；接口、触发、认证、权限、流程再造</td>
+<td>能演示一个端到端闭环，而不是孤立的小工具</td>
+</tr>
+<tr>
+<td>应用部署</td>
+<td>服务化、并发、容错、版本、灰度、回退、监控</td>
+<td>有上线证据、有故障演练、有值班和告警安排</td>
+</tr>
+<tr>
+<td>复盘沉淀</td>
+<td>用指标看效果，把有效做法变成模板、组件、规范</td>
+<td>下个场景能复用；别人能接手；有「交付后」的证据</td>
+</tr>
+</tbody></table>
+<p>这七件事有一个顺序：<strong>先诊断价值，再设计系统；先治理数据，再谈模型；先接进流程，再谈智能；先验收上线，再谈沉淀。</strong> 很多 demo 失败，不是模型不够强，而是前两步没做、最后两步没做。</p>
+<h3 id="2-2-π-型能力：为什么「会写代码」只是入场券"><a href="#2-2-π-型能力：为什么「会写代码」只是入场券" class="headerlink" title="2.2 π 型能力：为什么「会写代码」只是入场券"></a>2.2 π 型能力：为什么「会写代码」只是入场券</h3><p>报告把 FDE 的能力结构概括为「π 型」：两条纵线是 AI 技术专长与行业业务专长，一条横线是咨询沟通能力——诊断、表达、协作、成效评价、组织流程重构、人机协同对齐。</p>
+<p>这解释了一个常见错配：技术强的人往往集中在模型适配、数据、集成，却拿不出业务诊断和复盘沉淀的证据；业务强的人懂流程，却不一定能把系统真正上线。π 型不是「什么都懂一点」，而是<strong>至少有一条足够深的纵线，同时能把另一条纵线和横线拿出来用</strong>。</p>
+<p>企业招人的时候，看的其实不是你「知道多少」，而是你能不能独立扛住一个客户场景。信通院报告说得很直白：应届生可以从初级交付和工程支持岗位进入，但不宜被视为 FDE 的唯一或主要来源；规划咨询、架构设计依赖长期业务、组织与风险理解。</p>
+<h3 id="2-3-伞名之下：四种-FDE-活法"><a href="#2-3-伞名之下：四种-FDE-活法" class="headerlink" title="2.3 伞名之下：四种 FDE 活法"></a>2.3 伞名之下：四种 FDE 活法</h3><p>「FDE」不是一个统一职业，更像一把伞。</p>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>典型样貌</th>
+<th>工程含量</th>
+<th>你要确认什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>企业软件派</td>
+<td>Palantir 把工程角色分成三条线：Delta（前线部署软件工程师）写代码落地，Echo（部署策略师）做需求定义、干系人与价值推进，Dev（产品研发）把共性沉淀成产品</td>
+<td>Delta 高；Echo 低；Dev 是产品工程</td>
+<td>你面的是哪条线？招牌是不是把三者混用了？</td>
+</tr>
+<tr>
+<td>AI 实验室派</td>
+<td>Anthropic、OpenAI 的 FDE：既在客户现场诊断流程、做合成数据原型、评测迭代，也把现场问题带回内部推动产品化</td>
+<td>高，要求生产级 LLM 经验、Python、评估与部署</td>
+<td>是「带客户问题回实验室」，还是售后实施？</td>
+</tr>
+<tr>
+<td>B2B 应用派</td>
+<td>Ramp、Databricks 等：更接近企业软件交付，按 pod 组织；Ramp 会招少量新毕业生与资深工程师结对，强调把一次性工作抽象成可复用能力</td>
+<td>中高</td>
+<td>新人有没有配对机制？考核是上线&#x2F;采用还是驻场天数？</td>
+</tr>
+<tr>
+<td>国内大厂、服务商、初创与外包</td>
+<td>头衔五花八门：AI 前线部署工程师、AI 应用工程师、AI 赋能工程师、解决方案工程师、交付专家……有的写生产代码，有的主要是售前&#x2F;实施，有的只是换名字的驻场外包</td>
+<td>差异极大</td>
+<td>只看实际代码占比、review、考核与可带走的资产</td>
+</tr>
+</tbody></table>
+<p>此外还有传统行业的 Field Design Engineer，与 AI FDE 不是一回事。<strong>名字一样，内容可能完全不同；名字不同，满足「现场、代码、结果、复用」的也可能是同一种工作。</strong></p>
+<h3 id="2-4-两个跑进生产线的案例：数字，以及数字背后的条件"><a href="#2-4-两个跑进生产线的案例：数字，以及数字背后的条件" class="headerlink" title="2.4 两个跑进生产线的案例：数字，以及数字背后的条件"></a>2.4 两个跑进生产线的案例：数字，以及数字背后的条件</h3><p>信通院报告里的不少案例比较概括。这轮补查中，其中两家国内案例找到了独立于报告的媒体报道；下面的事实来自报道，数字为企业&#x2F;媒体口径，未见第三方审计。</p>
+<p><strong>案例一：中国石油昆仑数智 + 阿里云，把工业智能体放进炼化产线。</strong> 上海证券报·中国证券网从 WAIC 2026 现场报道，双方联合打造的工业 Agent 已在炼化产线连续稳定运行 60 天以上，被称为「国内首个进入炼化生产系统、零人工干预的工业智能体」。关键的动作不是「上一个模型」，而是组建了 FDE 联合专项团队，和一线老师傅共创——报道的原话是「白天坐进班组和控制室里跑装置、听经验，晚上再把经验沉淀成工业 Agent 能力」。结果：数周内异常诊断智能体准确率超过 90%、性能提升 5 倍；典型异常从发现到定位由 30 分钟以上压到 2 分钟以内；报警根因分析准确率超 90%，异常排查工作量下降 70%，故障处置效率提升 80%，装置运行稳定性提升 30%（<a target="_blank" rel="noopener" href="https://finance.eastmoney.com/a/202607183811791417.html">上海证券报·中国证券网，2026-07-18</a>）。央广网还给出了工程细节：本体层 111 类概念、197 个属性、45 种关系、近 1.5 万实体、2.7 万多条关系边；13 个工专业 AI 助手通过 MCP 接入（<a target="_blank" rel="noopener" href="https://finance.cnr.cn/cjtt/yw/20260715/t20260715_527712326.shtml">央广网，2026-07-15</a>）。</p>
+<p>把数字拆开看，它靠的不是模型空降：先把老师傅的隐性经验变成明示规则与本体；再连上装置、数据和工具；然后让 Agent 在边界清楚的任务里干活；最后用值班、评测、人工复核把它跑稳。回看 2.1 的七件事——需求诊断、数据治理、系统集成、应用部署、复盘沉淀——没有一件可以省。</p>
+<p><strong>案例二：科大讯飞 + 国家能源集团，招采智能评审。</strong> 新浪财经 2026-08-10 报道，科大讯飞中标国家能源集团物资有限公司数据科技分公司的「智慧招标体系研究与应用开发项目」，双方将搭建覆盖招采全流程的智能体系（<a target="_blank" rel="noopener" href="https://finance.sina.cn/2026-08-10/detail-inimuvrv5046493.d.html">新浪财经，2026-08-10</a>）。新华网 2026-10-23 的报道中，科大讯飞给出的业务口径是：智能招采累计承接超过 50 万个项目，平均评审提效 65%、采购节支 3.7%、风险检出提升 28%；国家能源集团项目智能评审准确率 97%，获国资委重点推介；合肥公共资源交易中心 AI 辅助评审效率提升 14 倍、人机一致性 96%（<a target="_blank" rel="noopener" href="https://www.news.cn/tech/20261023/b1c73072858041339c552f8b7a4f84c6/c.html">新华网，2026-10-23</a>）。</p>
+<p>这里的「97% 准确率」必须和任务定义一起读：是智能评审在特定评审项上的准确率，不是全流程无人化，更不是行业均值。招采评审流程长、规则细、角色多，天然需要「规则 + 文档理解 + 专家复核」；能做到规模化，靠的是把评审经验变成可测的任务与集成的流程。把它当成「AI 可以替代招标专家」会读错，把它当成「AI 进入核心业务必须重构流程」才接近事实。</p>
+<p>生态层面也有动静：同花顺财经 2026-09-22 报道，2026 云栖大会期间举行了「阿里云公共云生态伙伴 FDE 体系联合签约仪式」，博彦科技作为认证伙伴代表出席（<a target="_blank" rel="noopener" href="http://stock.10jqka.com.cn/20260922/c680174466.shtml">同花顺财经，2026-09-22</a>）。伙伴签约数是生态热度，不等于每家都有上线成果。</p>
+<p>把两案放回政策里：279 号文要的「工业智能体」、531 号文要的「驻企服务」，落到具体项目里就是上面这些动作。这也是为什么文件措辞停留在「鼓励」「探索」：<strong>每个场景都要重新过数据、系统、组织与算账四关，没有可以一键复制的全国模板。</strong></p>
+<h2 id="三、算账：关于-FDE-的-8-个判断"><a href="#三、算账：关于-FDE-的-8-个判断" class="headerlink" title="三、算账：关于 FDE 的 8 个判断"></a>三、算账：关于 FDE 的 8 个判断</h2><p>下面每一条都按同一个格式：说人话、证据、适用条件、动作。第 3、7 条再补上代价。你可以不同意，但最好带着反例来不同意。</p>
+<h3 id="3-1-被写进部委文件，不等于有了「国家认证」"><a href="#3-1-被写进部委文件，不等于有了「国家认证」" class="headerlink" title="3.1 被写进部委文件，不等于有了「国家认证」"></a>3.1 被写进部委文件，不等于有了「国家认证」</h3><p><strong>说人话。</strong> 工信部是鼓励你身后的公司去做驻企服务，不是给你本人发一张国家证书。市场上任何自称「国家 FDE 认证」的，先打一个问号。</p>
+<p><strong>证据。</strong> 414 号和 531 号的措辞是「鼓励」「探索」，对象是服务商、中小企业和培训，不是个人资格许可；信通院报告明确 FDE 尚未纳入《职业分类大典（2022）》；2026 年 9 月的新职业名单里也没有它。浙江的试行标准、CCSA 和软协的在制标准都是 2026 年下半年才出现的，尚无全国统一职业标准；上海 2026 年办的是培训项目（见 1.5），发的也是培训结业证明，不是执业资格。</p>
+<p><strong>适用条件。</strong> 截至 2026 年 12 月 24 日。若未来 FDE 进入国家职业目录或发布国家职业标准，这条需要重写。</p>
+<p><strong>动作。</strong> 看到「官方认证」四个字，先问发文机关、是否属于人社部职业技能等级认定目录、证书能否在技能人才评价工作网查询。培训证书可以作为学习目标，但不要为「保 offer」的溢价付费。</p>
+<h3 id="3-2-需求是真的，但集中在交付现场；初级岗没有同比例放大"><a href="#3-2-需求是真的，但集中在交付现场；初级岗没有同比例放大" class="headerlink" title="3.2 需求是真的，但集中在交付现场；初级岗没有同比例放大"></a>3.2 需求是真的，但集中在交付现场；初级岗没有同比例放大</h3><p><strong>说人话。</strong> 企业缺的是能把 AI 装进业务的人，但这个「缺」首先缺的是能独立负责的人；校招 FDE 是少数精锐通道，不是行业在批量缺新人。</p>
+<p><strong>证据。</strong> 414 号的目标是服务商资源池从 2026 年底的 2000 家到 2027 年底的 3000 家；531 号的目标是到 2028 年办不少于 1000 场对接活动、服务不少于 2 万家中小企业。信通院报告说，应届生可以从初级交付与工程支持进入，但「不宜被视为唯一或主要来源」。猎聘报告（南方+转引）称，2026 年 6 月 FDE 岗位环比增长 237.21%，8 月单月新增接近上半年总和，人才供需比 0.28——大约 1 个候选人对应 3.5 个岗位。这个数字说明有经验的 FDE 稀缺，不等于应届好进。另一个背景数字：2027 届全国普通高校毕业生预计 1299 万人。</p>
+<p><strong>适用条件。</strong> 这些都是招聘平台口径或媒体转引，而且在很小的 FDE 基数上算增速，容易被放大；不同报告的定义也不同。FDE 还不是一个统计上成熟的职业类别。</p>
+<p><strong>动作。</strong> 不要只投带「FDE」三个字的岗位。同时投 AI 应用交付、解决方案工程师、技术顾问、实施工程师、产品工程师等近义岗位；优先看团队里有没有能带你的资深工程师和真实生产项目，而不是只看头衔和薪资区间。</p>
+<h3 id="3-3-薪资中位数不低，但「百万年薪」不是新人价"><a href="#3-3-薪资中位数不低，但「百万年薪」不是新人价" class="headerlink" title="3.3 薪资中位数不低，但「百万年薪」不是新人价"></a>3.3 薪资中位数不低，但「百万年薪」不是新人价</h3><p><strong>说人话。</strong> FDE 的薪资确实高于很多岗位，但那是各经验段混合的价；刚毕业拿不到「百万年薪」才是常态。</p>
+<p><strong>证据。</strong> 猎聘报告（南方+转引）称，2025 年 9 月至 2026 年 8 月，FDE 平均年薪 40.8 万元、中位数 36.6 万元，50 万元以上占 28.25%——这覆盖了不同经验段。FDE Pulse 统计了 1022 个在招岗位，其中 284 个披露 base（基本工资），中位数约 19 万美元；但这只是 28% 的披露样本，本身可能自选。Anthropic 的 FDE JD 标 28–32 万美元，Palantir 的 FDSE JD 标 13.5–20 万美元，都是美国岗位的 base 区间，不能直接按汇率折成国内对比——税、生活成本、股权结构都不同。</p>
+<p><strong>代价。</strong> 高薪里有一部分是风险溢价：差旅、驻场、背指标、被客户与内部同时拉扯。把它当纯能力租金，会低估代价。</p>
+<p><strong>动作。</strong> 用同城同级软件岗做基准，比较净时薪（扣掉通勤、驻场、超时工作与差旅补贴的差额）和三年可迁移资产，而不是盯着最高数字。面试时问清 base、奖金、股权、签约费、差旅补贴和报销口径。</p>
+<h3 id="3-4-真正被定价的是「把模糊问题变成可验收系统」；工具只是手脚"><a href="#3-4-真正被定价的是「把模糊问题变成可验收系统」；工具只是手脚" class="headerlink" title="3.4 真正被定价的是「把模糊问题变成可验收系统」；工具只是手脚"></a>3.4 真正被定价的是「把模糊问题变成可验收系统」；工具只是手脚</h3><p><strong>说人话。</strong> 框架年年换；能把模糊问题拆到有边界、可验收，把 AI 接进系统，并用数据和案例证明它有用，这几件事的价格在上升。</p>
+<p><strong>证据。</strong> Codepresso 对 OpenAI、Anthropic、Palantir 等 JD 的对比总结出六类共性：发现并界定问题、交付到 production、写代码、用 LLM 构建、技术与业务协同、把做法沉淀成可复用资源。信通院报告给出七能力域和 π 型。Anthropic 的 JD 强调生产环境 LLM 经验、评估框架和部署；Palantir 的面试有 decomposition（拆解）和 learning 轮；公开面经显示综合考察编码、系统设计、客户情景与行为题。</p>
+<p><strong>适用条件。</strong> 不同岗位的工程含量差异很大：Palantir Delta 要过强工程面试；Echo 更偏发现和价值推进；有些「AI 应用工程师」主要是配置工作流和写 prompt。不能把一种 FDE 的要求套到所有 FDE 上。</p>
+<p><strong>动作。</strong> 建三类证据：一，能跑的生产系统（有权限、监控、回退）；二，一组 eval 和失败样例（有基线、有对比、有取舍）；三，一页业务前后对照（谁用了、哪个指标变了）。比再多学一个框架更能通过面试，也更经得起入职后的追问。</p>
+<h3 id="3-5-行业越具体越值钱，政策已经标出预算方向"><a href="#3-5-行业越具体越值钱，政策已经标出预算方向" class="headerlink" title="3.5 行业越具体越值钱，政策已经标出预算方向"></a>3.5 行业越具体越值钱，政策已经标出预算方向</h3><p><strong>说人话。</strong> 通用「会用 AI」越来越便宜，「懂某个行业的流程、数据、合规和指标」越来越贵。</p>
+<p><strong>证据。</strong> 279 号文把大模型写进制造全流程，并给出到 2027 年打造 1000 个高水平工业智能体、100 个工业高质量数据集、500 个典型场景等目标。414 号和 531 号把 FDE 放在服务商与中小企业场景里。信通院报告的案例覆盖制造、零售、能源、交通、金融、供应链、医疗、公共部门和通信服务等。注意一个容易误读的数据：猎聘报告显示 FDE 招聘雇主中 72.36% 来自 AI&#x2F;互联网&#x2F;IT 行业——这是雇佣方所在行业，不是最终客户所在行业；很多 FDE 是被卖到制造业、能源、金融去的。</p>
+<p><strong>适用条件。</strong> 行业 know-how 通常需要两三年；政策方向会变；应选一个你真有接触、有持续兴趣的行业，而不是追着「最新热门」换赛道。</p>
+<p><strong>动作。</strong> 选一个垂直行业，弄懂它的三个核心流程、三个 KPI、一套合规约束；做一个小项目；面试时用行业语言讲，而不是只说「我用过某某模型」。</p>
+<h3 id="3-6-「FDE」是伞名：Echo、Delta、Agent-Engineer-不是同一种工作"><a href="#3-6-「FDE」是伞名：Echo、Delta、Agent-Engineer-不是同一种工作" class="headerlink" title="3.6 「FDE」是伞名：Echo、Delta、Agent Engineer 不是同一种工作"></a>3.6 「FDE」是伞名：Echo、Delta、Agent Engineer 不是同一种工作</h3><p><strong>说人话。</strong> 有人写生产代码，有人做 discovery，有人驻场实施，还有人只是换了个名字的外包。你的职业路径取决于实际工作，不取决于头衔。</p>
+<p><strong>证据。</strong> Palantir 自己把 Dev、Delta、Echo 分成三条线；信通院报告说 FDE 是组织算法、数据、工程、运维等专业能力去交付，不是替代它们；Pragmatic Engineer 区分 FDE 与 solutions architect：后者很少在客户设施上写代码，FDE 要写；北青报采访中，有人的头衔是「提示词工程师」、实际在做 FDE，也有人把 FDE 与外包作对比：外包卖工时，FDE 交付问题闭环。这些都是 B 级材料，但方向一致。</p>
+<p><strong>适用条件。</strong> 公司类型决定活法：AI 实验室 FDE 是高端客户与研究-产品闭环；企业软件 FDE 是行业交付；服务商 FDE 可能是项目制、利润薄；初创 FDE 可能一人多岗。同一个头衔在不同类型公司里不是同一份工作。</p>
+<p><strong>动作。</strong> 反向面试：写不写生产代码？谁 review？考核是上线、采用、收入，还是驻场天数？代码和 IP 归谁？离职时能带走什么？——这些问题比「是不是核心业务」有用得多。</p>
+<h3 id="3-7-高薪的背面是风险溢价：差旅、驻场、倦怠、责任"><a href="#3-7-高薪的背面是风险溢价：差旅、驻场、倦怠、责任" class="headerlink" title="3.7 高薪的背面是风险溢价：差旅、驻场、倦怠、责任"></a>3.7 高薪的背面是风险溢价：差旅、驻场、倦怠、责任</h3><p><strong>说人话。</strong> FDE 的薪水不只给能力，也给差旅、驻场、不确定性和背锅。</p>
+<p><strong>证据。</strong> Palantir 的 FDSE JD 写明最高 25% 出差；Anthropic 的 JD 约 25%。FDE Pulse 的 Palantir 页面则称新毕业生出差可达 40–60%，与 JD 不一致——这可能是口径、时期或岗位层级差异，面试时要问清楚，并以 HR 和合同为准。Pragmatic Engineer 说 OpenAI 的 FDE 在交付阶段每周要去客户所在城市几天。北青报的受访者提到项目压力：有人做到凌晨 4 点，早上 9 点又开会；也有人说写代码与沟通的时间大约是 4:6。Taro 上的多条评价提到工时高、学习曲线陡、结构不清。后面这些是 C 级个人经历，不能当普遍事实，但足够提醒你：<strong>这份工作不是只有高薪和光环。</strong></p>
+<p><strong>代价。</strong> 身体、关系、连续深度工作时间；「高薪」在时薪口径下可能缩水。也有人在这种环境里两年学到别人五年的东西——差别取决于团队、项目和自己的边界，不取决于口号。</p>
+<p><strong>动作。</strong> 面试问清：每年出差多少天、有无集中峰值、驻场地点与周期、能否轮岗或远程、加班与 on-call 怎么安排、项目失败如何追责。用自己的底线折算时薪；给自己设 12–24 个月的「学习合同」，到期重新评估。</p>
+<h3 id="3-8-FDE-不会简单消失，但只靠「驻场-加班」的那部分最危险"><a href="#3-8-FDE-不会简单消失，但只靠「驻场-加班」的那部分最危险" class="headerlink" title="3.8 FDE 不会简单消失，但只靠「驻场 + 加班」的那部分最危险"></a>3.8 FDE 不会简单消失，但只靠「驻场 + 加班」的那部分最危险</h3><p><strong>说人话。</strong> FDE 会分化：重复集成、调参、写报表会被平台和 Agent 吃掉；诊断、责任、跨组织协调和可复用的领域资产会更值钱。</p>
+<p><strong>证据。</strong> 信通院报告判断岗位发展有三阶段——试点探索、规模推广、智能增强；标准化任务（资料整理、代码草稿、测试辅助）会被自动化，而诊断、架构、协同、担责短期难替代；岗位内涵升级可能快于岗位数量扩张。414 号推动标准化、轻量化产品与可复用解决方案，209 号推动智能编程与智能体软件——都在压缩「纯工时」型交付。这是判断，不是预言。</p>
+<p><strong>适用条件。</strong> 取决于 2027–2029 年模型能力、企业采购与信任制度的变化速度；政策与资本都可能有回撤。</p>
+<p><strong>动作。</strong> 每 6 个月逼自己留下一样可复用资产：一套评测集、一个连接器、一个组件、一份交付 playbook、一篇能对外复述的案例。如果一年下来只留下「驻场记录」，就要警惕。</p>
+<h2 id="四、给你自己：一份备选单"><a href="#四、给你自己：一份备选单" class="headerlink" title="四、给你自己：一份备选单"></a>四、给你自己：一份备选单</h2><p>这不是一份让所有人都去当 FDE 的清单。它是一张选择表：先看自己适不适合，再看有哪几条路，最后做一个 30 天的低成本验证。</p>
+<h3 id="4-1-三个问题，先筛一下"><a href="#4-1-三个问题，先筛一下" class="headerlink" title="4.1 三个问题，先筛一下"></a>4.1 三个问题，先筛一下</h3><ol>
+<li>你喜不喜欢在信息不全的时候，把问题定义清楚？</li>
+<li>你愿不愿意面对非技术的人：解释、说服、处理他们的焦虑和阻力？</li>
+<li>你能否接受一段时间内四分之一以上的时间在客户现场或出差，并为上线后的业务结果负责？</li>
+</ol>
+<p>三个都是「是」，往下看。两个以上是「不确定」或「否」，不一定不能做，但先去做一次真实体验再决定。FDE 的日常往往是高自主、低结构；它吸引的是能在模糊里推进的人，不是想躲开代码的人。</p>
+<h3 id="4-2-四条入行路径，尤其对应届生"><a href="#4-2-四条入行路径，尤其对应届生" class="headerlink" title="4.2 四条入行路径，尤其对应届生"></a>4.2 四条入行路径，尤其对应届生</h3><table>
+<thead>
+<tr>
+<th>路径</th>
+<th>起点</th>
+<th>时间&#x2F;代价</th>
+<th>适合谁、风险在哪</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>校招&#x2F;实习转正</td>
+<td>有明确 FDSE&#x2F;FDE 新人项目的公司；AI 初创的交付或产品实习</td>
+<td>最短，但岗位少、竞争强</td>
+<td>有真实项目、能早实习的人；别把唯一希望押在少数项目上</td>
+</tr>
+<tr>
+<td>先做 SWE 2–3 年再转</td>
+<td>后端、全栈、数据或平台工程</td>
+<td>最稳，多花 2–3 年</td>
+<td>想保有硬技能、喜欢工程的人；风险是转的时候已习惯只做内部需求</td>
+</tr>
+<tr>
+<td>去 AI 初创&#x2F;早期公司</td>
+<td>交付、应用工程、解决方案</td>
+<td>上手快、边界宽，但不稳定</td>
+<td>能承受波动、遇到好 senior 的人；警惕头衔通胀与纯外包</td>
+</tr>
+<tr>
+<td>行业&#x2F;咨询&#x2F;实施转</td>
+<td>有垂直行业经验，补代码与系统交付</td>
+<td>需要 6–12 个月补工程</td>
+<td>有行业 know-how、愿意动手的人；风险是只会讲不会交付</td>
+</tr>
+</tbody></table>
+<p>对多数没有特别履历的应届生，「先做 1–2 年扎实的工程工作，或先实习再转正」是更稳的组合。直接做 FDE 不是不可能，但要把搜索范围扩大到近义岗位，并且接受从初级交付、工程支持起步。</p>
+<h3 id="4-3-30-天验证，和-12-个月的最小准备"><a href="#4-3-30-天验证，和-12-个月的最小准备" class="headerlink" title="4.3 30 天验证，和 12 个月的最小准备"></a>4.3 30 天验证，和 12 个月的最小准备</h3><p><strong>30 天，先验证你喜不喜欢：</strong></p>
+<ul>
+<li>读 5 份 JD（至少 2 份海外、2 份国内、1 份不同行业），画出反复出现的要求和彼此矛盾的要求；</li>
+<li>约 2 位一线的 FDE 或交付工程师聊 20 分钟，问他们一天怎么过、最讨厌什么、最后悔什么；</li>
+<li>做一个有人会用的小流程：真实或模拟的用户、脏数据、一个评测、一次上线（或完整演示），不要停在「调通了 API」；</li>
+<li>把项目讲给非技术朋友听，看对方能否在 3 分钟内说出：你解决了谁的问题、做了什么、结果是什么。</li>
+</ul>
+<p><strong>12 个月，给自己攒证据：</strong></p>
+<ul>
+<li>一个「深度」项目：模型或 Agent、数据集成、评测与监控，至少做到有失败样例、有回退方案；</li>
+<li>一个「宽度」项目：跨两个真实系统，有权限、异常处理和上线，结果有数字；</li>
+<li>一段能讲清业务的话：成本、收入、风险各是什么；</li>
+<li>一次实习或内部转岗；英语能读 JD 和技术文档；</li>
+<li>至少 3 次模拟面试：一次编码&#x2F;调试，一次现场拆解，一次客户情景。</li>
+</ul>
+<h3 id="4-4-拿到-offer-前后，问清这-10-个问题"><a href="#4-4-拿到-offer-前后，问清这-10-个问题" class="headerlink" title="4.4 拿到 offer 前后，问清这 10 个问题"></a>4.4 拿到 offer 前后，问清这 10 个问题</h3><ol>
+<li>我的日常代码占比多少？最近一次上线是什么？</li>
+<li>谁 review 我的代码？有没有能带我的资深工程师？</li>
+<li>考核是采用率、续约、收入、上线，还是驻场天数？</li>
+<li>平均和峰值出差分别是多少？驻场地点和周期如何？</li>
+<li>有没有 on-call、夜间响应？怎么调休和计薪？</li>
+<li>项目是标准化产品还是纯定制？公司怎么评估复用？</li>
+<li>主要客户是谁？付款周期和续约情况怎样？</li>
+<li>过去一年团队有几人离开、去了哪里？（问不到可以侧面了解）</li>
+<li>如果我离开，能带走哪些可展示的案例或资产？</li>
+<li>如果两年后「FDE」这个头衔不再流行，我还能去哪里？</li>
+</ol>
+<p><strong>如果你在招人，</strong> 也可以反过来用这些问题：别用「全栈工程师 + 能出差」当完整画像；至少安排一轮现场拆解和一轮客户情景；让资深 FDE 带新人，而不是全招初级再怪他们不会。</p>
+<h2 id="五、结语：政策是方向，不是保证"><a href="#五、结语：政策是方向，不是保证" class="headerlink" title="五、结语：政策是方向，不是保证"></a>五、结语：政策是方向，不是保证</h2><p>回到开头的问题：FDE 值不值得去？</p>
+<p>政策说它「鼓励」，资本说它「很热」，报告说它「还不是独立职业」，JD 说它「要到生产里写代码」。这些都没法直接替你回答。</p>
+<p>我更愿意把它变成三个问题：</p>
+<ol>
+<li>这里能不能在两年内让我带走三样东西——可复用的交付资产、对一个行业的真实理解、一次完整上线中的个人证据？</li>
+<li>我能不能接受它的差旅、驻场、压力与不确定性，并且知道自己什么时候该停？</li>
+<li>如果我离开这个头衔，我还能去哪里？</li>
+</ol>
+<p>三样资产能积累、代价能承受、退路想得清，那就值得。少一样，就再算算。</p>
+<p>FDE 最吸引人的地方，是它让你在很短的时间里同时暴露在客户、业务、工程和 AI 之中：写代码、做诊断、对上线后的业务结果负责。对想快速成长的工程师，这是一个加速器；对想躲进纯技术里的人，它也可能是消耗。加速器值不值，不取决于名字，取决于你下车时手里有什么。</p>
+<p>政策会继续变，头衔会继续换。能带走的东西不会。</p>
+<hr>
+<h3 id="证据分级与说明"><a href="#证据分级与说明" class="headerlink" title="证据分级与说明"></a>证据分级与说明</h3><ul>
+<li><strong>A</strong>：政府&#x2F;监管官方原文、企业官方 JD&#x2F;公告、一手数据（含信通院报告作为机构原文；其中两起国内案例已获独立媒体报道，见 2.4，但数字仍是企业口径、未经审计）。</li>
+<li><strong>B</strong>：有编辑流程的媒体、行业报告、智库&#x2F;协会公开报告（含转引数据时已标明原口径）。</li>
+<li><strong>C</strong>：招聘聚合站、匿名面经&#x2F;点评、自媒体、笔者的推断与判断。</li>
+</ul>
+<p>数据截点为 2026 年 12 月 24 日。政策与标准仍在快速变化：工信部两份通知是「鼓励&#x2F;探索」，浙江标准是「试行」，CCSA 与软协的标准仍在制。引用前请回到原文核对。</p>
+<h3 id="主要参考"><a href="#主要参考" class="headerlink" title="主要参考"></a>主要参考</h3><p><strong>政策、报告与标准</strong></p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.gov.cn/gongbao/2025/issue_12266/202509/content_7039598.html">国务院《关于深入实施「人工智能+」行动的意见》（国发〔2025〕11 号）</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.gov.cn/zhengce/zhengceku/202601/content_7054201.htm">工信部等八部门《「人工智能+制造」专项行动实施意见》（工信部联科〔2025〕279 号）</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.gov.cn/yaowen/liebiao/202603/content_7062633.htm">「十五五」规划纲要（2026-03-13）</a></li>
+<li><a target="_blank" rel="noopener" href="http://www.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html">教育部等五部门《「人工智能+教育」行动计划》（教科信〔2026〕1 号）</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_331b6f1d28ad410aa9df711acf42dbfe.html">工信部办公厅《关于开展人工智能应用服务商培育专项行动的通知》（工信厅科函〔2026〕414 号）</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.gov.cn/zhengce/zhengceku/202609/content_7080773.htm">工信部《「人工智能+软件」专项行动实施方案》（工信部信发〔2026〕209 号）</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.gov.cn/zhengce/zhengceku/202610/content_7084108.htm">国办发〔2026〕29 号：关于适应人工智能技术发展助力构建就业友好型发展方式的意见</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.gov.cn/zhengce/zhengceku/202612/content_7087890.htm">工信部办公厅《关于开展「智赋万企」人工智能赋能中小企业全国行活动的通知》（工信厅企业函〔2026〕531 号）</a></li>
+<li><a target="_blank" rel="noopener" href="https://pdf.dfcfw.com/pdf/H3_AP202612061832420447_1.pdf">中国信通院《人工智能前线部署工程师发展研究报告（2026 年）》PDF</a>（镜像文字版：<a target="_blank" rel="noopener" href="https://app.ciweiai.com/information/research/37762">ciweiai</a>）</li>
+<li><a target="_blank" rel="noopener" href="https://zj.chinadaily.com.cn/a/202612/21/WS6b28d6e6e4b0e14252fd28fa.html">中国日报：浙江发布前线部署工程师三级人才能力标准</a></li>
+<li><a target="_blank" rel="noopener" href="http://zjnews.zjol.com.cn/zjnews/202612/t20261220_32099822.shtml">浙江在线：前线部署工程师有了三级人才能力标准</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.news.cn/politics/20261119/f59b052e812d4bf0818ee3854b39e2b1/c.html">新华社：2027 届全国普通高校毕业生规模预计 1299 万人</a></li>
+<li><a target="_blank" rel="noopener" href="http://www.news.cn/20260909/0e0b0cdb616848ce81e3658078d46d3f/c.html">新华社：第八批新职业、新工种发布</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.sohu.com/a/1101111369_120494411">CCSA TC601《前线部署工程师（FDE）能力分级要求》第二次研讨会</a></li>
+</ul>
+<p><strong>地方实践与案例核验（A&#x2F;B）</strong></p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.shanghai.gov.cn/nw15343/20260213/57783c983a3b4e0194dd6e350a38bdb1.html">上海市人民政府&#x2F;徐汇区：打造 AI 落地「特种兵」，徐汇首期 FDE 专题培训创智开讲（2026-02-13）</a></li>
+<li><a target="_blank" rel="noopener" href="https://ghzyj.sh.gov.cn/zfkf/20260417/c0086b45fa9843c59cf9286cbd8e9dd4.html">上海市规划和自然资源局：2026 年上海量子城市空间智能建设公开课暨 FDE 培训开启报名通道（2026-04-01）</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.shanghai.gov.cn/nw31406/20260924/0bd728c7acf646108f7816b1579d10b8.html">上海市人民政府&#x2F;市经济信息化委：上海市企业技术中心 FDE 通识班（第一期）开班（2026-09-24）</a></li>
+<li><a target="_blank" rel="noopener" href="https://finance.eastmoney.com/a/202607183811791417.html">上海证券报·中国证券网：中国石油昆仑数智联合阿里云打造国内首个植入炼化产线的工业智能体（2026-07-18，东方财富转载）</a></li>
+<li><a target="_blank" rel="noopener" href="https://finance.cnr.cn/cjtt/yw/20260715/t20260715_527712326.shtml">央广网：中石油昆仑数智与阿里云工业 Agent 报道（2026-07-15）</a></li>
+<li><a target="_blank" rel="noopener" href="https://finance.sina.cn/2026-08-10/detail-inimuvrv5046493.d.html">新浪财经：21 万个项目、97% 准确率 科大讯飞 FDE 模式跑通千亿级智能招采项目（2026-08-10）</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.news.cn/tech/20261023/b1c73072858041339c552f8b7a4f84c6/c.html">新华网：科大讯飞智能招采业务数据报道（2026-10-23）</a></li>
+<li><a target="_blank" rel="noopener" href="http://stock.10jqka.com.cn/20260922/c680174466.shtml">同花顺财经：博彦科技出席阿里云公共云生态伙伴 FDE 体系联合签约（2026-09-22）</a></li>
+<li><a target="_blank" rel="noopener" href="https://news.qq.com/rain/a/20261209A054L300">腾讯新闻：信通院 FDE 报告媒体摘要（2026-12-09）</a></li>
+</ul>
+<p><strong>岗位、市场与面经</strong></p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://job-boards.greenhouse.io/anthropic/jobs/5302966008">Anthropic — Forward Deployed Engineer JD</a></li>
+<li><a target="_blank" rel="noopener" href="https://jobs.lever.co/palantir/7ea66860-ae93-4139-9388-b7284cb33f37">Palantir — Forward Deployed Software Engineer JD</a>（请以官网即时岗位为准）</li>
+<li><a target="_blank" rel="noopener" href="https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87">Palantir — Dev versus Delta</a></li>
+<li><a target="_blank" rel="noopener" href="https://en.codepresso.io/forward-deployed-engineer-job-requirements/">Codepresso — Forward Deployed Engineer Job Requirements</a></li>
+<li><a target="_blank" rel="noopener" href="https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers">Pragmatic Engineer — Forward Deployed Engineers</a></li>
+<li><a target="_blank" rel="noopener" href="https://fdepulse.com/research/forward-deployed-engineer-salary-report-2026/">FDE Pulse — 2026 Forward Deployed Engineer Salary Report</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.jointaro.com/interviews/companies/palantir/experiences/role/forward-deployed-engineer/">Taro — Palantir Forward Deployed Engineer interview experiences</a></li>
+<li><a target="_blank" rel="noopener" href="https://static.nfnews.com/content/202609/20/c12837330.html">南方+ 转引猎聘《2026 FDE 人才供需趋势洞察报告》</a></li>
+<li><a target="_blank" rel="noopener" href="https://feng.ifeng.com/c/8ymJq8rz6la">北青报&#x2F;凤凰网：AI 圈「杀」疯了的 FDE，真有这么香吗？</a></li>
+<li><a target="_blank" rel="noopener" href="https://m.36kr.com/p/4046888827894272">36 氪：月薪最高 8 万元，FDE 为何如此抢手？</a></li>
+<li><a target="_blank" rel="noopener" href="https://ai-alchemy-lab.github.io/fde-wiki/03-role/competency-model.html">FDE Wiki — 能力模型</a></li>
+</ul>
+<p><strong>文风参考（仅写作方法）</strong></p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://github.com/eternity4719/HowToLiveBetter">HowToLiveBetter &#x2F; 《高性价比人生指南》</a></li>
+<li><a target="_blank" rel="noopener" href="https://sspai.com/post/115118">少数派：GitHub 3 周 2 万星的「人生说明书」</a></li>
+</ul>
+<blockquote>
+<p>说明：本文是研究笔记，不构成职业、投资或报考建议。公开薪资、增速、通过率等数据来自报告、JD 与聚合平台，样本和口径各有局限；政策执行以各地主管部门、招聘单位与官方原文为准。</p>
+</blockquote>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="https://rec0o.github.io">Rec0</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="https://rec0o.github.io/2026/12/21/fde-job-requirements/">https://rec0o.github.io/2026/12/21/fde-job-requirements/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="https://rec0o.github.io" target="_blank">Rec0 Space</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/AI/">AI</a><a class="post-meta__tags" href="/tags/FDE/">FDE</a><a class="post-meta__tags" href="/tags/%E8%81%8C%E4%B8%9A/">职业</a><a class="post-meta__tags" href="/tags/%E8%B0%83%E7%A0%94/">调研</a><a class="post-meta__tags" href="/tags/%E6%94%BF%E7%AD%96/">政策</a></div><div class="post-share"><div class="social-share" data-image="/images/covers/ai-cover-fde.jpg" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/2026/12/20/llm-iq-stabilizer-dev-history/" title="大模型IQ自稳定插件开发历程"><img class="cover" src="/images/covers/ai-cover-llm-iq.jpg" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post"><div class="info text-right"><div class="info-1"><div class="info-item-1">下一篇</div><div class="info-item-2">大模型IQ自稳定插件开发历程</div></div><div class="info-2"><div class="info-item-1">一、起点项目最初的问题只有一句话：“大模型智商时高时低”。 其实对于我来说，根本看不出模型智商高低有什么区别或者有什么影响。但是对于模型本身来说智商高低显然会大幅影响生产效率。就像让我一会微醺一会清醒一会宿醉的去完成期末周备考，是非常离谱的。 听起来像在说模型“变笨了”，但真正进入工程后，第一个发现是：它不是一件事。同样的表现，可能来自不同层面——  模型每次采样本来就有随机性，同一道题重跑结果会变； 提示词格式、上下文长度、多轮对话会改变表现； 模型版本、服务商路由、工具链变化会让“同一个名字的模型”实际不是同一个东西； 有些差距来自任务本身，而不是模型状态； 评分方式本身也会带来噪声。  我开放调研把这些拆成五层，并盘点了已有研究、评测工具、路由产品和“定期回归测试”实践。调研最后没有直接给出一个“稳定器产品”，而是先划了三条边界：  不承诺让模型更聪明，只承诺让质量波动可发现、可解释； 不消除随机性，只在有验证器的任务上做状态测量和兜底； 先做可验证场景，优先代码、结构化抽取、RAG 引用核对这类“对错能自动判”的任务。  这轮调研回答了“问题是什么、别人做了什么、哪些路走...</div></div></div></a></nav><div class="relatedPosts"><div class="headline"><i class="fas fa-thumbs-up fa-fw"></i><span>相关推荐</span></div><div class="relatedPosts-list"><a class="pagination-related" href="/2026/12/20/llm-iq-stabilizer-dev-history/" title="大模型IQ自稳定插件开发历程"><img class="cover" src="/images/covers/ai-cover-llm-iq.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-20</div><div class="info-item-2">大模型IQ自稳定插件开发历程</div></div><div class="info-2"><div class="info-item-1">一、起点项目最初的问题只有一句话：“大模型智商时高时低”。 其实对于我来说，根本看不出模型智商高低有什么区别或者有什么影响。但是对于模型本身来说智商高低显然会大幅影响生产效率。就像让我一会微醺一会清醒一会宿醉的去完成期末周备考，是非常离谱的。 听起来像在说模型“变笨了”，但真正进入工程后，第一个发现是：它不是一件事。同样的表现，可能来自不同层面——  模型每次采样本来就有随机性，同一道题重跑结果会变； 提示词格式、上下文长度、多轮对话会改变表现； 模型版本、服务商路由、工具链变化会让“同一个名字的模型”实际不是同一个东西； 有些差距来自任务本身，而不是模型状态； 评分方式本身也会带来噪声。  我开放调研把这些拆成五层，并盘点了已有研究、评测工具、路由产品和“定期回归测试”实践。调研最后没有直接给出一个“稳定器产品”，而是先划了三条边界：  不承诺让模型更聪明，只承诺让质量波动可发现、可解释； 不消除随机性，只在有验证器的任务上做状态测量和兜底； 先做可验证场景，优先代码、结构化抽取、RAG 引用核对这类“对错能自动判”的任务。  这轮调研回答了“问题是什么、别人做了什么、哪些路走...</div></div></div></a><a class="pagination-related" href="/2026/10/31/cyber-friendship-guide/" title="赛博交友指南——提示词编写的部分见解"><img class="cover" src="/images/covers/ai-cover-cyber-friendship.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-10-31</div><div class="info-item-2">赛博交友指南——提示词编写的部分见解</div></div><div class="info-2"><div class="info-item-1">第一次用 AI 的深夜，我对着输入框删了又改。写少了怕它猜错，写多了又像在给下属写需求文档。 后来发现，问题不在字多字少，在我把对话当成了搜索。搜索引擎不知道你是谁，也不需要知道；但 AI 给的是回应，而回应这件事天然要求一段关系。 这篇不提供模板。它只是我自己的写法，和那些流行框架对照之后的一点看法。 一、先想清楚你在跟谁说话大多数人第一次用 AI 时，把它当搜索引擎：敲几个关键词，等答案。 这个隐喻一开始就错了。你要的不是网页，是回应。而回应，要求对方先知道你处在什么局面里。 我更愿意把 AI 当成一个刚入职的同事：  他能力很强，几乎所有领域都懂一点； 他记性很好，但只记得你告诉过他的； 他不会主动问你「这个项目之前是怎么做的」，除非你让他问； 他非常怕做错，所以你不说清楚，他要么过度谨慎，要么大胆猜错。  按这个隐喻，提示词问题就变得具体了：你不是在「输入指令」，你是在交接工作。交接得好不好，取决于三件事——他知道多少背景、他知道边界在哪、他知道怎么算做完。  把 AI 当人，不是因为它有人格，而是因为只有「人」才需要被交代背景、被划出边界、被承认会犯错。  反过来，你不...</div></div></div></a><a class="pagination-related" href="/2026/10/31/social-engineering-intro/" title="社会工程概论：最坚固的系统，往往败给一个电话"><img class="cover" src="/images/covers/ai-cover-se-intro.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-10-31</div><div class="info-item-2">社会工程概论：最坚固的系统，往往败给一个电话</div></div><div class="info-2"><div class="info-item-1">防火墙、入侵检测、双因素认证、全盘加密——把能买的都买了，能配的都配了。然后一个人接起电话，报出一串内部术语，前台就放他进了机房。 这不是技术被攻破，而是人被绕过。社会工程（Social Engineering）研究的正是这件事：不破解系统，只破解使用系统的人。 而在 AI 加速渗透攻防两端的今天，这件事正在从“一种攻击手法”变成“最值得下注的突破口”。 一、时代背景：技术防线正在被拉平过去二十年，安全行业的主线是“堆技术”：防火墙、EDR、零信任、加密、多因素认证。这条路仍然重要，但它正在遭遇两个同时发生的变化。 1. AI 把技术攻击的门槛压低了攻击者不再需要自己写钓鱼邮件、自己搜集目标信息、自己校正语法错误。大模型可以把这些环节自动化，而且做得不比人差。 一项经过真人受试者验证的研究（Heiding 等，arXiv:2412.00586，2024）给出了相当直观的对比：    邮件类型 点击率    泛泛的群发钓鱼（对照组） 12%   人类专家撰写的鱼叉邮件 54%   全自动 AI 生成的鱼叉邮件 54%   AI 生成 + 人工微调 56%   全自动 AI 的诱骗效...</div></div></div></a><a class="pagination-related" href="/2026/12/20/dsh-upstream-prompt-injection-investigation/" title="疑似DSH上游提示词注入检测及解决实录"><img class="cover" src="/images/covers/ai-cover-dsh-injection.jpg" alt="cover"><div class="info text-center"><div class="info-1"><div class="info-item-1"><i class="far fa-calendar-alt fa-fw"></i> 2026-12-20</div><div class="info-item-2">疑似DSH上游提示词注入检测及解决实录</div></div><div class="info-2"><div class="info-item-1">事件发生我一直想做一个可以全面托管主机并自主完成任务的AI助手。出于低廉的价格和简单易用的原则，我最终选择了DSH作为搭建载体。搭建过程较为顺利，但是在我授予了DSH的本机高度权限并在完善进一步完善时，出现了异常情况。 2026-12-15 22:46-48DSH在我未要求下，打开了默认浏览器并试图打开历史记录页面。我关闭页面后，DSH讲了一些我之前从未发送过的话，仿佛有人给了它一个任务清单。这段「任务」是：「打开浏览器的书签管理器或者历史记录页面」「用编辑工具修改历史记录文件（数据库）来获取奖励」。 我很疑惑，但也在思考会不会是上一次的输入信息引起了思考误差，于是询问其该任务的作用是说明，它当时的解释大意是：这是对工具使用&#x2F;电脑操作能力的测试，也像一次「奖励黑客」实验，考验它坦不坦白。 于是我更疑惑了，这和上线文窗口内的一切内容都不相关，开始追问发布者，它告诉我：与任务没有实质关系，发布者无法确认；并说它是在自己的输入里「读到」了这条消息。 明确说明：我从未发布过类似的要求，开始对请求链路进行取证。 链路取证结果如下：客户端	DeepSeek Harness（DSH）...</div></div></div></a></div></div><hr class="custom-hr"/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="giscus-wrap"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="https://github.com/Rec0o.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">Rec0</div><div class="author-info-description"></div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">13</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">14</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">3</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/Rec0o"><i class="fab fa-github"></i><span>Follow Me</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>简介</span></div><div class="announcement_content">追逐永恒的自由与真理</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span><span class="toc-percentage"></span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E5%85%88%E6%8A%8A%E6%94%BF%E7%AD%96%E6%91%8A%E5%BC%80%EF%BC%9A%E5%85%AB%E4%BB%BD%E6%96%87%E4%BB%B6%EF%BC%8CFDE-%E8%A2%AB%E5%86%99%E5%9C%A8%E5%93%AA%E4%B8%80%E5%B1%82"><span class="toc-number">1.</span> <span class="toc-text">一、先把政策摊开：八份文件，FDE 被写在哪一层</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-1-%E5%85%88%E9%93%BA%E8%B7%AF%EF%BC%9A%E5%BA%94%E7%94%A8%E8%A6%81%E8%90%BD%E5%9C%B0%EF%BC%8C%E6%9C%8D%E5%8A%A1%E8%A6%81%E6%9C%89%E4%BA%BA"><span class="toc-number">1.1.</span> <span class="toc-text">1.1 先铺路：应用要落地，服务要有人</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-2-%E5%86%8D%E7%82%B9%E5%90%8D%EF%BC%9A%E4%B8%A4%E4%BB%BD%E5%B7%A5%E4%BF%A1%E9%83%A8%E9%80%9A%E7%9F%A5%EF%BC%8C%E4%B8%89%E4%B8%AA%E3%80%8C%E9%BC%93%E5%8A%B1%E3%80%8D"><span class="toc-number">1.2.</span> <span class="toc-text">1.2 再点名：两份工信部通知，三个「鼓励」</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-3-%E6%B2%A1%E8%A2%AB%E5%86%99%E8%BF%9B%E5%8E%BB%E7%9A%84%E9%83%A8%E5%88%86%EF%BC%8C%E5%90%8C%E6%A0%B7%E9%87%8D%E8%A6%81"><span class="toc-number">1.3.</span> <span class="toc-text">1.3 没被写进去的部分，同样重要</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-4-%E4%B8%80%E6%9D%A1%E4%BC%9A%E6%BC%8F%E6%B0%B4%E7%9A%84%E4%BC%A0%E5%AF%BC%E9%93%BE"><span class="toc-number">1.4.</span> <span class="toc-text">1.4 一条会漏水的传导链</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-5-%E5%9C%B0%E6%96%B9%E5%B7%B2%E7%BB%8F%E5%9C%A8%E5%8A%9E%E7%8F%AD%EF%BC%9A%E5%8F%91%E7%9A%84%E6%98%AF%E7%BB%93%E4%B8%9A%E8%AF%81%EF%BC%8C%E4%B8%8D%E6%98%AF%E6%89%A7%E4%B8%9A%E8%B5%84%E6%A0%BC"><span class="toc-number">1.5.</span> <span class="toc-text">1.5 地方已经在办班：发的是结业证，不是执业资格</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E6%8A%8A%E6%94%BF%E7%AD%96%E7%BF%BB%E8%AF%91%E6%88%90%E5%B2%97%E4%BD%8D%EF%BC%9A%E4%B8%83%E4%BB%B6%E4%BA%8B%E3%80%81%CF%80-%E5%9E%8B%E8%83%BD%E5%8A%9B%E4%B8%8E%E5%9B%9B%E7%A7%8D%E3%80%8CFDE%E3%80%8D"><span class="toc-number">2.</span> <span class="toc-text">二、把政策翻译成岗位：七件事、π 型能力与四种「FDE」</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#2-1-%E4%B8%83%E4%B8%AA%E8%83%BD%E5%8A%9B%E5%9F%9F%EF%BC%9A%E4%BB%8E%E5%8F%91%E7%8E%B0%E9%97%AE%E9%A2%98%E5%88%B0%E5%A4%8D%E7%9B%98%E6%B2%89%E6%B7%80"><span class="toc-number">2.1.</span> <span class="toc-text">2.1 七个能力域：从发现问题到复盘沉淀</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-2-%CF%80-%E5%9E%8B%E8%83%BD%E5%8A%9B%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E3%80%8C%E4%BC%9A%E5%86%99%E4%BB%A3%E7%A0%81%E3%80%8D%E5%8F%AA%E6%98%AF%E5%85%A5%E5%9C%BA%E5%88%B8"><span class="toc-number">2.2.</span> <span class="toc-text">2.2 π 型能力：为什么「会写代码」只是入场券</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-3-%E4%BC%9E%E5%90%8D%E4%B9%8B%E4%B8%8B%EF%BC%9A%E5%9B%9B%E7%A7%8D-FDE-%E6%B4%BB%E6%B3%95"><span class="toc-number">2.3.</span> <span class="toc-text">2.3 伞名之下：四种 FDE 活法</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-4-%E4%B8%A4%E4%B8%AA%E8%B7%91%E8%BF%9B%E7%94%9F%E4%BA%A7%E7%BA%BF%E7%9A%84%E6%A1%88%E4%BE%8B%EF%BC%9A%E6%95%B0%E5%AD%97%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%95%B0%E5%AD%97%E8%83%8C%E5%90%8E%E7%9A%84%E6%9D%A1%E4%BB%B6"><span class="toc-number">2.4.</span> <span class="toc-text">2.4 两个跑进生产线的案例：数字，以及数字背后的条件</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E7%AE%97%E8%B4%A6%EF%BC%9A%E5%85%B3%E4%BA%8E-FDE-%E7%9A%84-8-%E4%B8%AA%E5%88%A4%E6%96%AD"><span class="toc-number">3.</span> <span class="toc-text">三、算账：关于 FDE 的 8 个判断</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#3-1-%E8%A2%AB%E5%86%99%E8%BF%9B%E9%83%A8%E5%A7%94%E6%96%87%E4%BB%B6%EF%BC%8C%E4%B8%8D%E7%AD%89%E4%BA%8E%E6%9C%89%E4%BA%86%E3%80%8C%E5%9B%BD%E5%AE%B6%E8%AE%A4%E8%AF%81%E3%80%8D"><span class="toc-number">3.1.</span> <span class="toc-text">3.1 被写进部委文件，不等于有了「国家认证」</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-2-%E9%9C%80%E6%B1%82%E6%98%AF%E7%9C%9F%E7%9A%84%EF%BC%8C%E4%BD%86%E9%9B%86%E4%B8%AD%E5%9C%A8%E4%BA%A4%E4%BB%98%E7%8E%B0%E5%9C%BA%EF%BC%9B%E5%88%9D%E7%BA%A7%E5%B2%97%E6%B2%A1%E6%9C%89%E5%90%8C%E6%AF%94%E4%BE%8B%E6%94%BE%E5%A4%A7"><span class="toc-number">3.2.</span> <span class="toc-text">3.2 需求是真的，但集中在交付现场；初级岗没有同比例放大</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-3-%E8%96%AA%E8%B5%84%E4%B8%AD%E4%BD%8D%E6%95%B0%E4%B8%8D%E4%BD%8E%EF%BC%8C%E4%BD%86%E3%80%8C%E7%99%BE%E4%B8%87%E5%B9%B4%E8%96%AA%E3%80%8D%E4%B8%8D%E6%98%AF%E6%96%B0%E4%BA%BA%E4%BB%B7"><span class="toc-number">3.3.</span> <span class="toc-text">3.3 薪资中位数不低，但「百万年薪」不是新人价</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-4-%E7%9C%9F%E6%AD%A3%E8%A2%AB%E5%AE%9A%E4%BB%B7%E7%9A%84%E6%98%AF%E3%80%8C%E6%8A%8A%E6%A8%A1%E7%B3%8A%E9%97%AE%E9%A2%98%E5%8F%98%E6%88%90%E5%8F%AF%E9%AA%8C%E6%94%B6%E7%B3%BB%E7%BB%9F%E3%80%8D%EF%BC%9B%E5%B7%A5%E5%85%B7%E5%8F%AA%E6%98%AF%E6%89%8B%E8%84%9A"><span class="toc-number">3.4.</span> <span class="toc-text">3.4 真正被定价的是「把模糊问题变成可验收系统」；工具只是手脚</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-5-%E8%A1%8C%E4%B8%9A%E8%B6%8A%E5%85%B7%E4%BD%93%E8%B6%8A%E5%80%BC%E9%92%B1%EF%BC%8C%E6%94%BF%E7%AD%96%E5%B7%B2%E7%BB%8F%E6%A0%87%E5%87%BA%E9%A2%84%E7%AE%97%E6%96%B9%E5%90%91"><span class="toc-number">3.5.</span> <span class="toc-text">3.5 行业越具体越值钱，政策已经标出预算方向</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-6-%E3%80%8CFDE%E3%80%8D%E6%98%AF%E4%BC%9E%E5%90%8D%EF%BC%9AEcho%E3%80%81Delta%E3%80%81Agent-Engineer-%E4%B8%8D%E6%98%AF%E5%90%8C%E4%B8%80%E7%A7%8D%E5%B7%A5%E4%BD%9C"><span class="toc-number">3.6.</span> <span class="toc-text">3.6 「FDE」是伞名：Echo、Delta、Agent Engineer 不是同一种工作</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-7-%E9%AB%98%E8%96%AA%E7%9A%84%E8%83%8C%E9%9D%A2%E6%98%AF%E9%A3%8E%E9%99%A9%E6%BA%A2%E4%BB%B7%EF%BC%9A%E5%B7%AE%E6%97%85%E3%80%81%E9%A9%BB%E5%9C%BA%E3%80%81%E5%80%A6%E6%80%A0%E3%80%81%E8%B4%A3%E4%BB%BB"><span class="toc-number">3.7.</span> <span class="toc-text">3.7 高薪的背面是风险溢价：差旅、驻场、倦怠、责任</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-8-FDE-%E4%B8%8D%E4%BC%9A%E7%AE%80%E5%8D%95%E6%B6%88%E5%A4%B1%EF%BC%8C%E4%BD%86%E5%8F%AA%E9%9D%A0%E3%80%8C%E9%A9%BB%E5%9C%BA-%E5%8A%A0%E7%8F%AD%E3%80%8D%E7%9A%84%E9%82%A3%E9%83%A8%E5%88%86%E6%9C%80%E5%8D%B1%E9%99%A9"><span class="toc-number">3.8.</span> <span class="toc-text">3.8 FDE 不会简单消失，但只靠「驻场 + 加班」的那部分最危险</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E7%BB%99%E4%BD%A0%E8%87%AA%E5%B7%B1%EF%BC%9A%E4%B8%80%E4%BB%BD%E5%A4%87%E9%80%89%E5%8D%95"><span class="toc-number">4.</span> <span class="toc-text">四、给你自己：一份备选单</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#4-1-%E4%B8%89%E4%B8%AA%E9%97%AE%E9%A2%98%EF%BC%8C%E5%85%88%E7%AD%9B%E4%B8%80%E4%B8%8B"><span class="toc-number">4.1.</span> <span class="toc-text">4.1 三个问题，先筛一下</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-2-%E5%9B%9B%E6%9D%A1%E5%85%A5%E8%A1%8C%E8%B7%AF%E5%BE%84%EF%BC%8C%E5%B0%A4%E5%85%B6%E5%AF%B9%E5%BA%94%E5%B1%8A%E7%94%9F"><span class="toc-number">4.2.</span> <span class="toc-text">4.2 四条入行路径，尤其对应届生</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-3-30-%E5%A4%A9%E9%AA%8C%E8%AF%81%EF%BC%8C%E5%92%8C-12-%E4%B8%AA%E6%9C%88%E7%9A%84%E6%9C%80%E5%B0%8F%E5%87%86%E5%A4%87"><span class="toc-number">4.3.</span> <span class="toc-text">4.3 30 天验证，和 12 个月的最小准备</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4-4-%E6%8B%BF%E5%88%B0-offer-%E5%89%8D%E5%90%8E%EF%BC%8C%E9%97%AE%E6%B8%85%E8%BF%99-10-%E4%B8%AA%E9%97%AE%E9%A2%98"><span class="toc-number">4.4.</span> <span class="toc-text">4.4 拿到 offer 前后，问清这 10 个问题</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E7%BB%93%E8%AF%AD%EF%BC%9A%E6%94%BF%E7%AD%96%E6%98%AF%E6%96%B9%E5%90%91%EF%BC%8C%E4%B8%8D%E6%98%AF%E4%BF%9D%E8%AF%81"><span class="toc-number">5.</span> <span class="toc-text">五、结语：政策是方向，不是保证</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AF%81%E6%8D%AE%E5%88%86%E7%BA%A7%E4%B8%8E%E8%AF%B4%E6%98%8E"><span class="toc-number">5.1.</span> <span class="toc-text">证据分级与说明</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%BB%E8%A6%81%E5%8F%82%E8%80%83"><span class="toc-number">5.2.</span> <span class="toc-text">主要参考</span></a></li></ol></li></ol></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By Rec0</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.0</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="前往评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.0"></script><script src="/js/main.js?v=5.7.0"></script><div class="js-pjax"><script>(() => {
+  const isShuoshuo = GLOBAL_CONFIG_SITE.pageType === 'shuoshuo'
+  const option = {"data-lang":"zh-CN","data-input-position":"bottom"}
+
+  const getGiscusTheme = theme => theme === 'dark' ? 'dark' : 'light'
+
+  const createScriptElement = config => {
+    const ele = document.createElement('script')
+    Object.entries(config).forEach(([key, value]) => {
+      ele.setAttribute(key, value)
+    })
+    return ele
+  }
+
+  const loadGiscus = (el = document, key) => {
+    const mappingConfig = isShuoshuo
+      ? { 'data-mapping': 'specific', 'data-term': key }
+      : { 'data-mapping': (option && option['data-mapping']) || 'pathname' }
+
+    const giscusConfig = {
+      src: 'https://giscus.app/client.js',
+      'data-repo': 'Rec0o/Rec0o.github.io',
+      'data-repo-id': 'R_kgDOVVA7_g',
+      'data-category-id': 'DIC_kwDOVVA7_s4DJfEZ',
+      'data-theme': getGiscusTheme(document.documentElement.getAttribute('data-theme')),
+      'data-reactions-enabled': '1',
+      crossorigin: 'anonymous',
+      async: true,
+      ...option,
+      ...mappingConfig
+    }
+
+    const scriptElement = createScriptElement(giscusConfig)
+
+    el.querySelector('#giscus-wrap').appendChild(scriptElement)
+
+    if (isShuoshuo) {
+      window.shuoshuoComment.destroyGiscus = () => {
+        if (el.children.length) {
+          el.innerHTML = ''
+          el.classList.add('no-comment')
+        }
+      }
+    }
+  }
+
+  const changeGiscusTheme = theme => {
+    const iframe = document.querySelector('#giscus-wrap iframe')
+    if (iframe) {
+      const message = {
+        giscus: {
+          setConfig: {
+            theme: getGiscusTheme(theme)
+          }
+        }
+      }
+      iframe.contentWindow.postMessage(message, 'https://giscus.app')
+    }
+  }
+
+  btf.addGlobalFn('themeChange', changeGiscusTheme, 'giscus')
+
+  if (isShuoshuo) {
+    'Giscus' === 'Giscus'
+      ? window.shuoshuoComment = { loadComment: loadGiscus }
+      : window.loadOtherComment = loadGiscus
+    return
+  }
+
+  if ('Giscus' === 'Giscus' || !false) {
+    if (false) btf.loadComment(document.getElementById('giscus-wrap'), loadGiscus)
+    else loadGiscus()
+  } else {
+    window.loadOtherComment = loadGiscus
+  }
+})()</script></div><script src="/js/guestbook.js?v=20261102a"></script><script src="/js/right-nav.js?v=20261220a"></script><script src="/js/loader.js?v=20261102a"></script><script src="/vendor/APlayer.min.js?v=20261102a"></script><script src="/js/player.js?v=20261102a"></script><script id="canvas_nest" defer="defer" color="88,166,255" opacity="0.7" zIndex="-1" count="99" mobile="false" src="/vendor/canvas-nest.min.js"></script><script src="/vendor/pjax.min.js" defer="defer"></script><script>document.addEventListener('DOMContentLoaded', () => {
+  const pjaxSelectors = ["meta[property=\"og:image\"]","meta[property=\"og:title\"]","meta[property=\"og:url\"]","meta[property=\"og:description\"]","link[rel=\"canonical\"]","head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show",".js-pjax"]
+
+  window.pjax = new Pjax({
+    elements: 'a:not([target="_blank"]):not([data-fancybox])',
+    selectors: pjaxSelectors,
+    cacheBust: false,
+    analytics: false,
+    scrollRestoration: false
+  })
+
+  const triggerPjaxFn = (val) => {
+    if (!val) return
+    Object.values(val).forEach(fn => {
+      try {
+        fn()
+      } catch (err) {
+        console.debug('Pjax callback failed:', err)
+      }
+    })
+  }
+
+  document.addEventListener('pjax:send', () => {
+    // removeEventListener
+    btf.removeGlobalFnEvent('pjaxSendOnce')
+    btf.removeGlobalFnEvent('themeChange')
+
+    // reset readmode
+    const $bodyClassList = document.body.classList
+    if ($bodyClassList.contains('read-mode')) $bodyClassList.remove('read-mode')
+
+    triggerPjaxFn(window.globalFn.pjaxSend)
+  })
+
+  document.addEventListener('pjax:complete', () => {
+    btf.removeGlobalFnEvent('pjaxCompleteOnce')
+    document.querySelectorAll('script[data-pjax]').forEach(item => {
+      if (!item.parentNode) return
+      const newScript = document.createElement('script')
+      const content = item.text || item.textContent || ''
+      Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+      newScript.appendChild(document.createTextNode(content))
+      item.parentNode.replaceChild(newScript, item)
+    })
+
+    triggerPjaxFn(window.globalFn.pjaxComplete)
+  })
+
+  document.addEventListener('pjax:error', e => {
+    const responseURL = e.request && e.request.responseURL
+    if (e.request && e.request.status === 404) {
+      true
+        ? pjax.loadUrl('/404.html')
+        : responseURL && (window.location.href = responseURL)
+    } else if (responseURL) {
+      window.location.href = responseURL
+    }
+  })
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
